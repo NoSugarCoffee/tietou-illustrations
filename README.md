@@ -1,0 +1,88 @@
+# 铁头配图
+
+用固定角色「铁头」给文章配手绘插图的 Agent Skill。
+
+铁头是一颗长了手脚的小脑袋，一个机灵的小姑娘：浅灰色的圆脑袋，中分刘海，头顶一个小圆髻，扎一根红头绳。她一眼看出门道，凑近了看，拆开看，伸手戳一下。
+
+<img src="skills/tietou-illustrations/assets/anchor.png" alt="铁头的定妆图：浅灰色圆脑袋，中分刘海，头顶圆髻扎着红头绳，细线手脚直接长在头上" width="280">
+
+![铁头做四个动作：凑近看纸箱、伸手按按钮、举着木板走、坐着托腮想](skills/tietou-illustrations/assets/poses.png)
+
+## 画出来是什么样
+
+![一台标着「模型」的巨大打印机吐出纸带，上面分段写着「文件。」「来读一下」「你好，我」，小小的铁头举着纸带的头在读](examples/01-answer-in-chunks.png)
+
+这张图讲「模型的回答是一截一截到的」。提示词在 [`examples/01-answer-in-chunks.prompt.md`](examples/01-answer-in-chunks.prompt.md)。
+
+## 它做什么
+
+你给它一篇文章，说「用铁头配图」，它会：
+
+1. 逐节判断哪里值得配图，不配的也说明理由。
+2. 把清单给你确认。
+3. 为每张图写提示词，图里的字逐字取自原文。
+4. 用定妆图作参考图出图。
+5. 对照检查清单看每一张，不合格的重新生成。
+6. 把图存到文章旁边，并在文章里插好引用。
+
+它画的是直觉：为什么需要这个东西，它像什么，哪里容易踩坑。要和代码逐字对上的机制图，用示意图更合适。
+
+## 安装
+
+skill 在 `skills/tietou-illustrations/` 目录。
+
+用 [APM](https://github.com/microsoft/apm) 管理 skill 的，在 `apm.yml` 里加：
+
+```yaml
+dependencies:
+  apm:
+    - git: NoSugarCoffee/tietou-illustrations
+      ref: <提交号>
+      skills:
+        - tietou-illustrations
+```
+
+手动安装：
+
+```bash
+git clone https://github.com/NoSugarCoffee/tietou-illustrations.git
+cp -R tietou-illustrations/skills/tietou-illustrations ~/.claude/skills/
+```
+
+Codex 用户把同一个目录复制到 `~/.codex/skills/`。
+
+## 出图需要什么
+
+默认用 [Codex CLI](https://github.com/openai/codex) 的内置出图，需要已登录的 ChatGPT 付费订阅，不需要 API key。命令在 [`references/prompt-template.md`](skills/tietou-illustrations/references/prompt-template.md) 里。
+
+没有 Codex 时，skill 会把每张图的提示词列出来。把提示词和 `assets/anchor.png` 一起贴到 ChatGPT 网页版就能生成。
+
+## 目录
+
+```
+skills/tietou-illustrations/
+  SKILL.md                  流程
+  references/
+    character.md            铁头的外形、性格、表情，提示词里的角色段
+    style.md                画风、画幅、颜色、图里的字
+    prompt-template.md      三种图的提示词模板，出图命令
+    qa-checklist.md         出图后的检查清单
+  assets/
+    anchor.png              定妆图，每次出图的参考图
+    poses.png               四个动作，对照用
+examples/                   示例图和提示词
+docs/design.md              这个仓库为什么这样设计
+```
+
+## 换成你自己的角色
+
+方法是 MIT 许可，可以直接拿去用。把 `references/character.md` 和 `assets/` 里的两张图换成你自己的角色，其余文件不用动。角色怎样设计才画得稳，见 [`docs/design.md`](docs/design.md)。
+
+## 许可
+
+- 方法、流程、文档：MIT，见 [`LICENSE`](LICENSE)。
+- 铁头这个角色和仓库里的所有图片：版权归作者所有，不在 MIT 之内，见 [`NOTICE.md`](NOTICE.md)。
+
+## 致谢
+
+流程来自 [小黑](https://github.com/helloianneo/ian-xiaohei-illustrations) 和 [小互 IP Studio](https://github.com/xiaohuailabs/xiaohu-ip-studio)。角色是独立设计的。详见 [`NOTICE.md`](NOTICE.md)。
