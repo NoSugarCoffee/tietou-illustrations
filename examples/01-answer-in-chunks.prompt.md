@@ -1,6 +1,6 @@
 Generate one standalone 3:2 horizontal Chinese article illustration. Landscape canvas, 1536x1024.
 
-A clean minimal hand-drawn line illustration on a PURE WHITE background with LOTS of empty white space. Thin slightly wobbly black ink lines, light watercolor wash, a single orange accent color. New Yorker restraint, big negative space. Not a slide, not vector, not a mascot poster. No title in the top-left corner.
+A clean minimal hand-drawn line illustration on a PURE WHITE background with LOTS of empty white space. Thin slightly wobbly black ink lines, light watercolor wash, a single red accent color, the same red as her hair band. New Yorker restraint, big negative space. Not a slide, not vector, not a mascot poster. No title in the top-left corner.
 
 ONE reference image = the identity of the recurring character. Keep it EXACTLY: the character is JUST A HEAD with limbs, a little girl reduced to her head. One soft rounded light-grey head, slightly wider than tall, flat matte wash. A cap of dark charcoal hair across the top with a CENTRE-PARTED fringe: the parting is in the middle of the forehead and the hair sweeps down symmetrically to the left and to the right. On top one small round hair bun tied at its base with a small RED hair band. Two small black dot eyes. One short mouth line curled up on ONE side only. Thin black stick arms attached at the sides of the head, thin black stick legs attached directly under the head, small dark oval feet. The red band is the only saturated color on the character.
 

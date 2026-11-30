@@ -9,7 +9,7 @@
 ```text
 Generate one standalone 3:2 horizontal Chinese article illustration. Landscape canvas, 1536x1024.
 
-A clean minimal hand-drawn line illustration on a PURE WHITE background with LOTS of empty white space. Thin slightly wobbly black ink lines, light watercolor wash, a single orange accent color. New Yorker restraint, big negative space. Not a slide, not vector, not a mascot poster. No title in the top-left corner.
+A clean minimal hand-drawn line illustration on a PURE WHITE background with LOTS of empty white space. Thin slightly wobbly black ink lines, light watercolor wash, a single red accent color, the same red as her hair band. New Yorker restraint, big negative space. Not a slide, not vector, not a mascot poster. No title in the top-left corner.
 
 [CHARACTER]
 
@@ -32,7 +32,7 @@ CONSTRAINTS: One image, one idea: {这张图要讲的那一件事}. Keep at leas
 ```text
 Generate one standalone 3:2 horizontal Chinese article illustration. Landscape canvas, 1536x1024.
 
-STYLE: hand-drawn sketch, thin slightly wobbly black ink lines, light watercolor wash, pure white background, lots of empty white space. Orange only for flow arrows. Not a slide, not vector, not a mascot poster. No title in the top-left corner.
+STYLE: hand-drawn sketch, thin slightly wobbly black ink lines, light watercolor wash, pure white background, lots of empty white space. Red only for her hair band and for flow arrows, the same red in both. Not a slide, not vector, not a mascot poster. No title in the top-left corner.
 
 [CHARACTER]
 
