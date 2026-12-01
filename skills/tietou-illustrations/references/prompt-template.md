@@ -97,4 +97,4 @@ codex exec --ignore-user-config --skip-git-repo-check --ephemeral \
 
 图在当前目录的 `out.png`。几张图可以同时发起，每张一个目录。
 
-一张图要几分钟。在后台发起时，等每个任务结束、每个目录里都有 `out.png` 再进入检查。图没出完之前，不结束这一轮，也不报告完成。
+一张图要几分钟。在后台发起时，等到每个任务的结束通知再去看 `out.png`。
