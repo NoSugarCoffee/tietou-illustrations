@@ -66,7 +66,7 @@ Codex 用户把同一个目录复制到 `~/.codex/skills/`。
 
 默认用 [Codex CLI](https://github.com/openai/codex) 的内置出图，需要已登录的 ChatGPT 付费订阅，不需要 API key。命令在 [`references/prompt-template.md`](skills/tietou-illustrations/references/prompt-template.md) 里。
 
-没有 Codex 时，skill 会把每张图的提示词列出来。把提示词和选好的参考图（正面用 `assets/anchor.png`，侧面或背面用 `assets/turnaround.png`）一起贴到 ChatGPT 网页版就能生成。
+没有 Codex 时，skill 会把每张图的提示词列出来。把提示词和选好的参考图（正面或略微转头用 `assets/anchor.png`，侧面、斜后方或正背面用 `assets/turnaround.png`）一起贴到 ChatGPT 网页版就能生成。
 
 ## 目录
 
@@ -80,7 +80,7 @@ skills/tietou-illustrations/
     qa-checklist.md         出图后的检查清单
   assets/
     anchor.png              正面定妆图
-    turnaround.png          四视角转面图，侧面和背面出图用
+    turnaround.png          四视角转面图，侧面、斜后方或正背面出图用
     poses.png               四个动作，对照用
 examples/                   示例图和提示词
 docs/design.md              这个仓库为什么这样设计

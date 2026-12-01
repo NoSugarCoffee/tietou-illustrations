@@ -2,7 +2,7 @@
 
 铁头是一颗长了手脚的小脑袋，一个机灵的小姑娘。她出现在每一张图里，读者靠她认出这是同一个作者的内容。
 
-`assets/anchor.png` 是她的定妆图。侧面和背面以 `assets/turnaround.png` 为准。`assets/poses.png` 是她做四个动作的样子，用来对照。
+`assets/anchor.png` 是她的定妆图，正面或略微转头时用。侧面、斜后方或正背面以 `assets/turnaround.png` 为准。`assets/poses.png` 是她做四个动作的样子，用来对照。
 
 ## 外形
 
@@ -56,13 +56,13 @@
 原样放进每一条提示词，一个词都不改。
 
 ```text
-Draw the same girl once, at the angle specified in the scene. Use the reference for her proportions and hair shape: the character is JUST A HEAD with limbs, a little girl reduced to her head. One soft rounded light-grey head, slightly wider than tall, flat matte wash. A cap of dark charcoal hair across the top with a CENTRE-PARTED fringe: the parting is in the middle of the forehead and the hair sweeps down symmetrically to the left and to the right. On top one small round hair bun tied at its base with a small RED hair band. From the front she has two black dot eyes and a short mouth usually curled up on one side. Thin black stick arms attached at the sides of the head, thin black stick legs attached directly under the head, small dark oval feet. The red band is the only saturated color on the character.
+Draw the same girl once, at the angle specified in the scene. Use the reference for her proportions and hair shape: the character is JUST A HEAD with limbs, a little girl reduced to her head. One soft rounded light-grey head, slightly wider than tall, flat matte wash. A cap of dark charcoal hair across the top with a CENTRE-PARTED fringe: the parting is in the middle of the forehead and the hair sweeps down symmetrically to the left and to the right. On top one small round hair bun tied at its base with a small RED hair band. From the front she has two black dot eyes and a short mouth curled up on ONE side only. Thin black stick arms attached at the sides of the head, thin black stick legs attached directly under the head, small dark oval feet. The red band is the only saturated color on the character.
 
 HARD RULES for the character:
 - There is NO torso, NO body, NO neck, NO clothes. Nothing exists below the head except the two stick legs.
 - The fringe parts at the middle of her forehead. Its visible shape changes with perspective.
 - In profile show only the near dot eye. From behind, hide eyes and mouth. The charcoal hair ends in a shallow arc above a light-grey band along the bottom of the head. In rear three-quarter view a sliver of cheek is visible.
-- Exactly two arms and two legs. The character is a solid OPAQUE shape; background lines stop at its outline.
+- Exactly two arms and two legs. Limbs occluded by the chosen view need not be visible. The character is a solid OPAQUE shape; background lines stop at its outline.
 ```
 
 ## 已经见过的走样

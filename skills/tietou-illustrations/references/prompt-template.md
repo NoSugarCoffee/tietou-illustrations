@@ -62,7 +62,7 @@ Generate one standalone 1:1 square illustration. 1024x1024. PURE WHITE backgroun
 
 VIEW: {她看向哪里，读者从哪个方向看她}.
 
-The character fills about 60% of the canvas height, centered. Pose: {姿势}. Mood: {用这个角度看得见的嘴或手脚动作表达情绪}.
+The character fills about 60% of the canvas height, centered. Pose: {姿势}. Mood: {character.md 表情表里的一行；背面视角只用手脚动作表达}.
 ```
 
 ## 怎么写画面描述
@@ -83,7 +83,7 @@ Use your built-in image generation tool to generate exactly ONE image from the p
 在一个空的临时目录里运行，`<skill>` 是这个 skill 的目录。正面或略微转头时选 `anchor.png`，侧面、斜后方或正背面选 `turnaround.png`。
 
 ```bash
-reference="<skill>/assets/anchor.png"  # 侧面或背面改用同目录的 turnaround.png
+reference="<skill>/assets/anchor.png"  # 侧面、斜后方或正背面改用同目录的 turnaround.png
 codex exec --ignore-user-config --skip-git-repo-check --ephemeral \
   -s workspace-write -C "$PWD" \
   -i "$reference" - < task.txt
