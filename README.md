@@ -81,6 +81,7 @@ skills/tietou-illustrations/
     poses.png               四个动作，对照用
 examples/                   示例图和提示词
 docs/design.md              这个仓库为什么这样设计
+docs/candidates/            定稿前对比的两个版本和它们的提示词
 ```
 
 ## 换成你自己的角色

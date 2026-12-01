@@ -79,7 +79,9 @@ Use your built-in image generation tool to generate exactly ONE image from the p
 ```bash
 codex exec --ignore-user-config --skip-git-repo-check --ephemeral \
   -s workspace-write -C "$PWD" \
-  -i <skill>/assets/anchor.png - < task.txt
+  -i <skill>/assets/anchor.png - < task.txt > run.log 2>&1
 ```
 
-图在当前目录的 `out.png`。几张图可以同时发起，每张一个目录。
+`--ignore-user-config` 让用户自己的 Codex 配置（MCP 服务、hook）留在这次对外的调用之外。
+
+一张图要一分多钟，日志有几百行，所以作为后台任务发起，输出进 `run.log`。几张图可以同时发起，每张一个目录。图在当前目录的 `out.png`，没有这个文件时看 `run.log`。
