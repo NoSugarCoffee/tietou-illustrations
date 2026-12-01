@@ -10,7 +10,7 @@
 
 | 部件 | 锁定成什么 |
 | --- | --- |
-| 头 | 一个圆润的浅灰色形状，略宽于高，像一块光滑的鹅卵石。平涂淡彩，没有高光 |
+| 头 | 一个圆润的浅灰色形状，略宽于高，像一块光滑的鹅卵石。表面哑光 |
 | 头发 | 头顶一片深炭灰色的头发，刘海中分，从额头正中向左右两边对称地垂下 |
 | 发髻 | 头顶正中一个小圆髻，根部扎一根红头绳 |
 | 强调色 | 红头绳是她身上唯一的鲜艳颜色 |
@@ -56,7 +56,7 @@
 原样放进每一条提示词，一个词都不改。
 
 ```text
-Draw the same girl once, at the angle specified in the scene. Use the reference for her proportions and hair shape: the character is JUST A HEAD with limbs, a little girl reduced to her head. One soft rounded light-grey head, slightly wider than tall, flat matte wash. A cap of dark charcoal hair across the top with a CENTRE-PARTED fringe: the parting is in the middle of the forehead and the hair sweeps down symmetrically to the left and to the right. On top one small round hair bun tied at its base with a small RED hair band. From the front she has two black dot eyes and a short mouth usually curled up on one side. Thin black stick arms attached at the sides of the head, thin black stick legs attached directly under the head, small dark oval feet. The red band is the only saturated color on the character.
+Draw the same girl once, at the angle specified in the scene. Use the reference for her proportions and hair shape: the character is JUST A HEAD with limbs, a little girl reduced to her head. One soft rounded light-grey head, slightly wider than tall, matte surface. A cap of dark charcoal hair across the top with a CENTRE-PARTED fringe: the parting is in the middle of the forehead and the hair sweeps down symmetrically to the left and to the right. On top one small round hair bun tied at its base with a small RED hair band. From the front she has two black dot eyes and a short mouth usually curled up on one side. Thin black stick arms attached at the sides of the head, thin black stick legs attached directly under the head, small dark oval feet. Keep the scene black, grey and white. The red hair band is the only saturated color on the character. Use that same red for any emphasis marks.
 
 HARD RULES for the character:
 - There is NO torso, NO body, NO neck, NO clothes. Nothing exists below the head except the two stick legs.
