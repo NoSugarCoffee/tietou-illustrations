@@ -2,7 +2,7 @@
 
 铁头是一颗长了手脚的小脑袋，一个机灵的小姑娘。她出现在每一张图里，读者靠她认出这是同一个作者的内容。
 
-`assets/anchor.png` 是她的定妆图。每次出图都把它作为参考图传给模型。`assets/poses.png` 是她做四个动作的样子，用来对照。
+`assets/anchor.png` 是她的定妆图。侧面和背面以 `assets/turnaround.png` 为准。`assets/poses.png` 是她做四个动作的样子，用来对照。
 
 ## 外形
 
@@ -32,7 +32,7 @@
 
 ## 表情
 
-眼睛永远是两颗圆点。表情只靠嘴和手脚变化。
+正面露出两颗点眼和嘴，侧面只露近处的一颗点眼。斜后方露一弯浅灰侧脸，正背面能看到后发际线下留出的一条浅灰色。两个背面视角都看不到眼睛和嘴，靠手脚和头的朝向传达情绪。
 
 | 情绪 | 嘴 | 配合的动作 |
 | --- | --- | --- |
@@ -56,12 +56,12 @@
 原样放进每一条提示词，一个词都不改。
 
 ```text
-ONE reference image = the identity of the recurring character. Keep it EXACTLY: the character is JUST A HEAD with limbs, a little girl reduced to her head. One soft rounded light-grey head, slightly wider than tall, flat matte wash. A cap of dark charcoal hair across the top with a CENTRE-PARTED fringe: the parting is in the middle of the forehead and the hair sweeps down symmetrically to the left and to the right. On top one small round hair bun tied at its base with a small RED hair band. Two small black dot eyes. One short mouth line curled up on ONE side only. Thin black stick arms attached at the sides of the head, thin black stick legs attached directly under the head, small dark oval feet. The red band is the only saturated color on the character.
+Draw the same girl once, at the angle specified in the scene. Use the reference for her proportions and hair shape: the character is JUST A HEAD with limbs, a little girl reduced to her head. One soft rounded light-grey head, slightly wider than tall, flat matte wash. A cap of dark charcoal hair across the top with a CENTRE-PARTED fringe: the parting is in the middle of the forehead and the hair sweeps down symmetrically to the left and to the right. On top one small round hair bun tied at its base with a small RED hair band. From the front she has two black dot eyes and a short mouth usually curled up on one side. Thin black stick arms attached at the sides of the head, thin black stick legs attached directly under the head, small dark oval feet. The red band is the only saturated color on the character.
 
 HARD RULES for the character:
 - There is NO torso, NO body, NO neck, NO clothes. Nothing exists below the head except the two stick legs.
-- The fringe is ALWAYS centre-parted and symmetric, even when the head tilts or turns.
-- Both eyes are visible. The head faces the viewer or is turned only slightly.
+- The fringe parts at the middle of her forehead. Its visible shape changes with perspective.
+- In profile show only the near dot eye. From behind, hide eyes and mouth. The charcoal hair ends in a shallow arc above a light-grey band along the bottom of the head. In rear three-quarter view a sliver of cheek is visible.
 - Exactly two arms and two legs. The character is a solid OPAQUE shape; background lines stop at its outline.
 ```
 
