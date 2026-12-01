@@ -29,7 +29,7 @@ designed independently.
   by Ian (MIT): list the points worth illustrating first, one idea per image,
   the character performs the core action, check every image after generation.
 - [xiaohuailabs/xiaohu-ip-studio](https://github.com/xiaohuailabs/xiaohu-ip-studio)
-  by 小互 (MIT): the anchor image passed as a reference on every generation,
+  by 小互 (MIT): a character reference image passed on every generation,
   the character sheet, and the rules that keep a character stable (one simple
   silhouette, a locked face, one signature, one accent color).
 - The "tiny character, huge object" composition of the hook image comes, by way
