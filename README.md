@@ -6,6 +6,8 @@
 
 <img src="skills/tietou-illustrations/assets/anchor.png" alt="铁头的定妆图：浅灰色圆脑袋，中分刘海，头顶圆髻扎着红头绳，细线手脚直接长在头上" width="280">
 
+![铁头的正面、侧面、斜后方和正背面](skills/tietou-illustrations/assets/turnaround.png)
+
 ![铁头做四个动作：凑近看纸箱、伸手按按钮、举着木板走、坐着托腮想](skills/tietou-illustrations/assets/poses.png)
 
 ## 画出来是什么样
@@ -21,7 +23,7 @@
 1. 逐节判断哪里值得配图，不配的也说明理由。
 2. 把清单给你确认。
 3. 为每张图写提示词，图里的字逐字取自原文。
-4. 用定妆图作参考图出图。
+4. 按铁头的视线和动作选镜头，用对应的参考图出图。
 5. 对照检查清单看每一张，不合格的重新生成。
 6. 把图存到文章旁边，并在文章里插好引用。
 
@@ -64,7 +66,7 @@ Codex 用户把同一个目录复制到 `~/.codex/skills/`。
 
 默认用 [Codex CLI](https://github.com/openai/codex) 的内置出图，需要已登录的 ChatGPT 付费订阅，不需要 API key。命令在 [`references/prompt-template.md`](skills/tietou-illustrations/references/prompt-template.md) 里。
 
-没有 Codex 时，skill 会把每张图的提示词列出来。把提示词和 `assets/anchor.png` 一起贴到 ChatGPT 网页版就能生成。
+没有 Codex 时，skill 会把每张图的提示词列出来。把提示词和选好的参考图（正面用 `assets/anchor.png`，侧面或背面用 `assets/turnaround.png`）一起贴到 ChatGPT 网页版就能生成。
 
 ## 目录
 
@@ -77,7 +79,8 @@ skills/tietou-illustrations/
     prompt-template.md      三种图的提示词模板，出图命令
     qa-checklist.md         出图后的检查清单
   assets/
-    anchor.png              定妆图，每次出图的参考图
+    anchor.png              正面定妆图
+    turnaround.png          四视角转面图，侧面和背面出图用
     poses.png               四个动作，对照用
 examples/                   示例图和提示词
 docs/design.md              这个仓库为什么这样设计
@@ -85,7 +88,7 @@ docs/design.md              这个仓库为什么这样设计
 
 ## 换成你自己的角色
 
-方法是 MIT 许可，可以直接拿去用。把 `references/character.md` 和 `assets/` 里的两张图换成你自己的角色，其余文件不用动。角色怎样设计才画得稳，见 [`docs/design.md`](docs/design.md)。
+方法是 MIT 许可，可以直接拿去用。把 `references/character.md` 和 `assets/` 里的角色图换成你自己的角色，其余文件不用动。角色怎样设计才画得稳，见 [`docs/design.md`](docs/design.md)。
 
 ## 许可
 

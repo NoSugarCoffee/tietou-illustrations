@@ -13,6 +13,8 @@ A clean minimal hand-drawn line illustration on a PURE WHITE background with LOT
 
 [CHARACTER]
 
+VIEW: {她看向哪里，读者从哪个方向看她}.
+
 Dramatic SCALE CONTRAST: {一个巨大的物件，占画面的哪一边，上面写着什么，它正在发生什么}.
 
 The character is TINY (about 12% of the canvas height), {她在哪里，正在对这个物件做什么}. The feeling comes from the SIZE CONTRAST, not from a face.
@@ -36,6 +38,8 @@ STYLE: hand-drawn sketch, thin slightly wobbly black ink lines, light watercolor
 
 [CHARACTER]
 
+VIEW: {她看向哪里，读者从哪个方向看她}.
+
 The character is a SMALL WORKING PART of the scene, about 15% of the canvas height, drawn in the same thin ink line as everything else.
 
 SCENE, left to right:
@@ -56,14 +60,16 @@ Generate one standalone 1:1 square illustration. 1024x1024. PURE WHITE backgroun
 
 [CHARACTER]
 
-The character fills about 60% of the canvas height, centered. Pose: {姿势}. Expression: {character.md 表情表里的一行}.
+VIEW: {她看向哪里，读者从哪个方向看她}.
+
+The character fills about 60% of the canvas height, centered. Pose: {姿势}. Mood: {用这个角度看得见的嘴或手脚动作表达情绪}.
 ```
 
 ## 怎么写画面描述
 
 1. 把文章里那个抽象的点换成一个物理动作：卡住、漏掉、接上、堵住、称一称、拆开。
 2. 把系统换成一个低科技的物件：打印机、传送带、闸门、漏斗、抽屉、水管、秤。一张图用一到两个。
-3. 让铁头做这个动作。她的手在物件上，身体在场景里面。
+3. 按她关注的东西选视角。拉开抽屉往里看，用侧脸，一只手还握着把手。拿着纸条等门里的人读完，用斜后方，双脚停在门槛外。
 4. 为这篇文章新想一个画面。`examples/` 里的图用来校准线条和留白。
 
 ## 交给 Codex 出图
@@ -74,12 +80,13 @@ The character fills about 60% of the canvas height, centered. Pose: {姿势}. Ex
 Use your built-in image generation tool to generate exactly ONE image from the prompt below, using the attached image as the character reference. Do not write code, do not draw it with SVG or Python. After the image is generated, copy the generated PNG file into the current directory as out.png and reply with only the path. Do not read any other files.
 ```
 
-在一个空的临时目录里运行，`<skill>` 是这个 skill 的目录：
+在一个空的临时目录里运行，`<skill>` 是这个 skill 的目录。正面或略微转头时选 `anchor.png`，侧面、斜后方或正背面选 `turnaround.png`。
 
 ```bash
+reference="<skill>/assets/anchor.png"  # 侧面或背面改用同目录的 turnaround.png
 codex exec --ignore-user-config --skip-git-repo-check --ephemeral \
   -s workspace-write -C "$PWD" \
-  -i <skill>/assets/anchor.png - < task.txt
+  -i "$reference" - < task.txt
 ```
 
 图在当前目录的 `out.png`。几张图可以同时发起，每张一个目录。

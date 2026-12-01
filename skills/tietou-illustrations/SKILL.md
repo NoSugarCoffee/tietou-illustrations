@@ -22,7 +22,8 @@ description: 用固定角色「铁头」给文章配图：手绘插图（章首�
 | `references/style.md` | 每次。画幅、颜色、图里的字 |
 | `references/prompt-template.md` | 写提示词和出图时 |
 | `references/qa-checklist.md` | 出图后 |
-| `assets/anchor.png` | 每次出图作为参考图；检查时对照 |
+| `assets/anchor.png` | 正面或略微转头时用的定妆图 |
+| `assets/turnaround.png` | 侧面、斜后方或正背面时用的四视角参考图 |
 | `assets/poses.png` | 拿不准她某个姿势该长什么样时 |
 | `references/diagram.md` | 画示意图时 |
 | `scripts/sketch.py` | 画示意图时。所有形状和文字都经过它 |
@@ -47,7 +48,7 @@ description: 用固定角色「铁头」给文章配图：手绘插图（章首�
 
 ### 2. 给用户确认
 
-把表和每张要配的图的一句话画面描述给用户看，等用户确认或修改。用户说「你定」时直接进下一步。
+把表和每张要配的图的一句话画面描述给用户看。插画写清她看向哪里、手在做什么、读者从哪个方向看她，等用户确认或修改。用户说「你定」时直接进下一步。
 
 做完的标志：用户确认了要画哪几张。
 
@@ -69,9 +70,9 @@ description: 用固定角色「铁头」给文章配图：手绘插图（章首�
 
 ### 5. 出图
 
-按 `references/prompt-template.md` 的「交给 Codex 出图」一节运行，`assets/anchor.png` 作为参考图。发给模型的只有提示词和这张定妆图。
+按 `references/prompt-template.md` 的「交给 Codex 出图」一节运行。按画面视角选择上表中对应的参考图，随提示词一起传入。
 
-当前环境没有 Codex 时，把每张图的提示词和 `assets/anchor.png` 的路径列给用户，由用户贴到 ChatGPT 网页版生成。
+当前环境没有 Codex 时，把每张图的提示词和选好的参考图路径列给用户，由用户贴到 ChatGPT 网页版生成。
 
 做完的标志：每张图有一个 PNG 文件。
 
