@@ -12,7 +12,7 @@
 
 ## 画出来是什么样
 
-![一台标着「模型」的巨大打印机吐出纸带，上面分段写着「文件。」「来读一下」「你好，我」，小小的铁头举着纸带的头在读](examples/01-answer-in-chunks.png)
+![一台标着「模型」的巨大打印机吐出纸带，上面分段写着「文件。」「来读一下」「你好，我」，铁头侧身举着纸带读，撕线顶端的短划和头绳同为红色](examples/01-answer-in-chunks.png)
 
 这张图讲「模型的回答是一截一截到的」。提示词在 [`examples/01-answer-in-chunks.prompt.md`](examples/01-answer-in-chunks.prompt.md)。
 
