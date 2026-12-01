@@ -1,6 +1,6 @@
 # 画风
 
-插画默认用手绘淡彩。用户指定 3D 盲盒时，整篇插画都用哑光公仔和微缩道具。视角按每张图的动作单独选择。把所选画风的英文段落填进模板的 `[STYLE]`。
+插画默认用手绘淡彩。用户指定画风时，整篇插画沿用该画风，除非单张另有指定。视角按每张图的动作单独选择。把所选画风的英文段落填进模板的 `[STYLE]`。
 
 ### 手绘淡彩
 
@@ -12,6 +12,18 @@ Hand-drawn editorial sketch on pure white paper. Thin slightly wobbly black ink 
 
 ```text
 Photograph a miniature scene of matte vinyl figures and props on a seamless white studio surface. Use broad soft lighting, subtle contact shadows and a crisp silhouette. Sculpt the charcoal hair and bun as simple solid shapes. Keep the dot eyes printed flat, the stick limbs slender and the small feet directly beneath the head. Use the reference for identity and pose. Render the scene in volume.
+```
+
+### 扁平矢量风
+
+```text
+Build the character and props from crisp geometric silhouettes on white. Use four solid neutral grey values and a single uniform fill for each plane. Give overlapping shapes distinct values so that small props, handles and the character's delicate limbs read at article width. Use hard edges without gradients, grain, highlights or cast shadows.
+```
+
+### 马克笔
+
+```text
+Draw the character and props with broad chisel-tip alcohol markers on white layout paper. Group parallel grey strokes along each surface, leaving the squared ends visible. Let overlapping strokes darken the ink and leave the lightest planes as white paper. Follow the sweep of the charcoal hair with individual strokes. Trace selected edges with a fine dark pen and use a small red stroke for the hair band.
 ```
 
 ## 画面
